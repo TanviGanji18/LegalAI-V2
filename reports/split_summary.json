@@ -1,0 +1,13 @@
+{
+    "random_state": 42,
+    "total_records": 16906,
+    "training_records": 11834,
+    "validation_records": 2536,
+    "testing_records": 2536,
+    "number_of_classes": 10,
+    "majority_class": "cited",
+    "majority_test_accuracy": 0.443217665615142,
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0
+}

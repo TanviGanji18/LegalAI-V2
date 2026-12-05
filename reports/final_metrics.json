@@ -1,0 +1,91 @@
+{
+    "model": "optimized_linear_svm",
+    "model_sha256": "c7b63a38035a4533eb10294274d21a4d9d8b64c8338739d3ae493e91226db9da",
+    "model_size_mb": 4.1096,
+    "selection_metric": "validation_macro_f1",
+    "model_configuration": {
+        "features": "word_unigram_bigram",
+        "C": 0.5,
+        "class_weight": "balanced"
+    },
+    "validation_metrics": {
+        "accuracy": 0.486198738170347,
+        "balanced_accuracy": 0.43611962619254996,
+        "macro_precision": 0.39256813983252525,
+        "macro_recall": 0.43611962619254996,
+        "macro_f1": 0.4074929461509802,
+        "weighted_f1": 0.4851274998144087,
+        "experiment": 5,
+        "features": "word_unigram_bigram",
+        "C": 0.5,
+        "class_weight": "balanced",
+        "feature_count": 50000,
+        "feature_time_seconds": 10.75,
+        "training_time_seconds": 3.5,
+        "model": "optimized_linear_svm",
+        "evaluation_dataset": "validation",
+        "selection_metric": "macro_f1",
+        "total_experiments": 60,
+        "quick_mode": false,
+        "model_size_mb": 4.1096,
+        "total_time_seconds": 1183.39,
+        "baseline_macro_f1": 0.3912,
+        "baseline_accuracy": 0.4826,
+        "macro_f1_improvement": 0.016292946150980203,
+        "test_dataset_used": false
+    },
+    "test_metrics": {
+        "samples": 2536,
+        "accuracy": 0.472397476340694,
+        "balanced_accuracy": 0.4113847199178623,
+        "macro_precision": 0.37297421497872507,
+        "macro_recall": 0.4113847199178623,
+        "macro_f1": 0.3804603191686279,
+        "weighted_f1": 0.47407774825339305
+    },
+    "majority_baseline": {
+        "samples": 2536,
+        "accuracy": 0.443217665615142,
+        "balanced_accuracy": 0.1,
+        "macro_precision": 0.044321766561514195,
+        "macro_recall": 0.1,
+        "macro_f1": 0.061420765027322397,
+        "weighted_f1": 0.27222768095705985
+    },
+    "test_shared_title_metrics": {
+        "samples": 863,
+        "accuracy": 0.4484356894553882,
+        "balanced_accuracy": 0.33667681647391795,
+        "macro_precision": 0.3077416712076412,
+        "macro_recall": 0.30300913482652614,
+        "macro_f1": 0.3016383107846522,
+        "weighted_f1": 0.452265305769107
+    },
+    "test_unseen_title_metrics": {
+        "samples": 1673,
+        "accuracy": 0.4847579199043634,
+        "balanced_accuracy": 0.40169244110710656,
+        "macro_precision": 0.371687234070899,
+        "macro_recall": 0.40169244110710656,
+        "macro_f1": 0.3743314927746505,
+        "weighted_f1": 0.48625304496400296
+    },
+    "data_quality": {
+        "train_test_exact_text_overlap": 0,
+        "validation_test_exact_text_overlap": 0,
+        "shared_case_title_records": 863,
+        "shared_case_id_records": 0,
+        "missing_case_title_records": 0
+    },
+    "prediction_time_seconds": 1.3957,
+    "average_prediction_ms": 0.5504,
+    "model_retrained": false,
+    "intended_use": "Experimental legal citation relationship classification",
+    "limitations": [
+        "Not a legal verdict prediction system.",
+        "Not a substitute for legal advice.",
+        "Class imbalance and label ambiguity.",
+        "Potential case-level and near-duplicate leakage.",
+        "Title-based subsets do not establish complete case independence."
+    ]
+}

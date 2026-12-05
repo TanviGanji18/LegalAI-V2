@@ -1,0 +1,50 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private datasets
+data/
+
+# Trained models and weights
+models/
+*.pkl
+*.pickle
+*.joblib
+*.keras
+*.h5
+*.npz
+*.npy
+weights.npz
+vocabulary.json
+
+# Commercial release
+release/
+*.zip
+
+# Generated outputs
+outputs/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

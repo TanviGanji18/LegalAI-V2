@@ -1,0 +1,11 @@
+case_outcome,total,training,validation,testing
+affirmed,103,72,16,15
+applied,1864,1305,280,279
+approved,78,55,12,11
+cited,7491,5244,1123,1124
+considered,1310,917,196,197
+discussed,865,605,130,130
+distinguished,482,337,72,73
+followed,1581,1107,237,237
+referred to,3037,2126,456,455
+related,95,66,14,15
